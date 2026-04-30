@@ -22,5 +22,5 @@ Note: One project (Whiteaway e-commerce analysis) is
 private due to data confidentiality.
 
 ### 📫 Let's connect
-LinkedIn: linkedin.com/in/magdalena-klimczak-9b53ab260
+LinkedIn: www.linkedin.com/in/magdalena-klimczak-9b53ab260
 Email: mklimczak05@gmail.com
