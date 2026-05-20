@@ -1,7 +1,7 @@
 ## Hi, I'm Magdalena 👋
 
 I'm a Data Analyst based in Aarhus, Denmark, 
-currently looking for an entry-level position as a 
+currently looking for a position as a
 Data Analyst or Business Intelligence Analyst.
 
 I came to data through a deliberate career change, 
